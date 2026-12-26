@@ -1,7 +1,6 @@
 ## Hi, I'm Rafael 👋
 
-Computer Science student at Tel-Hai Academic College (B.Sc., graduating August 2027),
-open to student and junior software development roles.
+CS student @ Tel-Hai (B.Sc. 2027) | Software Developer | Python, C++, JavaScript, SQL | Node.js, FastAPI | Open to student & junior roles
 
 I build full-stack web applications end to end - REST backends, SQL data layers,
 server-rendered UIs and real test suites - and I care about getting the security
