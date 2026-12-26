@@ -1,13 +1,13 @@
 ## Hi, I'm Rafael 👋
 
 Computer Science student at Tel-Hai Academic College (B.Sc., graduating August 2027),
-looking for a student software engineering position.
+open to student and junior software development roles.
 
 I build full-stack web applications end to end - REST backends, SQL data layers,
 server-rendered UIs and real test suites - and I care about getting the security
 details right rather than bolting them on later.
 
-**Working with:** Python · FastAPI · JavaScript · Node.js · Express · SQL/SQLite · Java · C/C++
+**Working with:** Python · C++ · JavaScript · Java · C · SQL · Node.js · Express · FastAPI · SQLite
 
 ### Selected projects
 
@@ -17,4 +17,4 @@ details right rather than bolting them on later.
 | [hebrew-text-summarizer](https://github.com/rafael-mishayev/hebrew-text-summarizer) | Async AI service that summarizes Hebrew text at three configurable lengths, with an RTL interface that works without JavaScript | Python, FastAPI, asyncio, Jinja2 |
 | [set-calculator](https://github.com/rafael-mishayev/set-calculator) ([live demo](https://rafael-mishayev.github.io/set-calculator/)) | Interactive set-theory calculator with a Venn diagram built from real circle-intersection geometry, calculation history and dark mode | Vanilla JavaScript, SVG, CSS |
 
-📫 rafaelmishayev@gmail.com
+📫 rafaelmishayev@gmail.com · [LinkedIn](https://www.linkedin.com/in/rafael-mishayev-755893418)
