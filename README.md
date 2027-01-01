@@ -1,6 +1,6 @@
 ## Hi, I'm Rafael 👋
 
-Oracle Developer Intern @ Deloitte | CS student @ Tel-Hai (B.Sc. August 2027) | Python, C++, JavaScript, SQL | Node.js, FastAPI
+Oracle Developer Intern @ Deloitte | CS student @ University of Kiryat Shmona Tel-Hai (B.Sc. August 2027) | Python, C++, JavaScript, SQL | Node.js, FastAPI
 
 I build full-stack web applications end to end - REST backends, SQL data layers,
 server-rendered UIs and real test suites - and I care about getting the security
